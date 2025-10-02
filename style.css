@@ -1,0 +1,52 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --snake-size: 10px;
+    --snake-color: lightcoral;
+    --berry-size: 10px;
+    --berry-color: lightblue;
+}
+
+body {
+    background-color: dimgray;
+}
+
+.snake {
+    padding: var(--snake-size);
+    background-color: var(--snake-color);
+    position: absolute;
+    border: 1px crimson solid;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+}
+
+.game {
+    border: 2px solid black;
+    height: 390px;
+    width: 910px;
+    margin: 20px;
+    background-color: azure;
+}
+
+.berry {
+    padding: var(--berry-size);
+    background-color: var(--berry-color);
+    position: absolute;
+    border: solid lightskyblue 1px;
+}
+
+p {
+    font-size: 20px;
+    color: white;
+    margin-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    display: block;
+}
